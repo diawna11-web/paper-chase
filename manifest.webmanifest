@@ -1,0 +1,15 @@
+{
+  "name": "Paper Chase",
+  "short_name": "Paper Chase",
+  "description": "Every new-hire form, every due date, one place. Fill out, store, and check off your onboarding paperwork.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6EF",
+  "theme_color": "#8FD3F4",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
